@@ -1,0 +1,37 @@
+# Banking Transaction Service
+
+This is a Spring Boot backend service that manages:
+
+- User
+- Account
+- Transaction
+
+## Features
+
+- Create User
+- Create Account
+- Transfer Money
+- Transaction History
+
+## Technologies
+
+- Java
+- Spring Boot
+- MySQL
+- JPA / Hibernate
+- REST API
+
+## Project Structure
+
+User → Account → Transaction
+
+Each transaction records:
+- from_account_id
+- to_account_id
+- amount
+- status
+- transaction_ref
+
+## Author
+
+Kiruthika
